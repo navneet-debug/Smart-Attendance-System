@@ -1,0 +1,12 @@
+student_name,DAV_TH,DAV_PR,CSS_TH,CSS_PR,SEPM_TH,SEPM_PR,ML_TH,ML_PR,total_attendance,percentage,remarks
+Alice Smith,25,14,22,13,28,12,26,11,151,75.5,Good
+Bob Johnson,28,12,25,11,24,15,27,13,155,77.5,Excellent
+Carol Davis,20,15,19,14,22,13,23,12,138,69.0,Defaulter
+David Wilson,30,10,28,12,26,11,25,14,146,73.0,Good
+Eve Brown,22,13,21,15,29,12,24,11,147,73.5,Good
+Frank Miller,18,16,17,10,20,14,21,12,128,64.0,Defaulter
+Grace Lee,29,11,30,13,25,10,28,14,160,80.0,Excellent
+Henry Taylor,26,14,23,12,27,13,22,15,152,76.0,Good
+Ivy Anderson,24,12,26,11,23,15,29,10,150,75.0,Good
+Jack Thomas,27,13,24,14,28,11,26,13,156,78.0,Good
+

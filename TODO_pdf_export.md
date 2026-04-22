@@ -1,0 +1,1 @@
+- [x] 1. Update pubspec.yaml - Add PDF dependencies&#10;- [x] 2. Run `flutter pub get`
